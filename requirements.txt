@@ -1,0 +1,5 @@
+Django>=4.2,<5.0
+psycopg2-binary>=2.9    # PostgreSQL adapter (optional, SQLite works out of the box)
+celery>=5.3             # Task queue for async alert processing
+redis>=5.0              # Celery broker
+djangorestframework>=3.14  # REST API layer
